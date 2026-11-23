@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-09 12:53",
-  "total": 119,
-  "freshmanCount": 55,
+  "updated": "2026-11-23 12:31",
+  "total": 126,
+  "freshmanCount": 58,
   "sources": [
     {
       "id": "tzgg",
@@ -9,7 +9,7 @@
       "url": "https://www.hufe.edu.cn/index/tzgg.htm",
       "status": "ok",
       "count": 14,
-      "time": "2026-11-09 12:52"
+      "time": "2026-11-23 12:31"
     },
     {
       "id": "home",
@@ -17,7 +17,7 @@
       "url": "https://www.hufe.edu.cn/",
       "status": "ok",
       "count": 9,
-      "time": "2026-11-09 12:52"
+      "time": "2026-11-23 12:31"
     },
     {
       "id": "zsw",
@@ -25,7 +25,7 @@
       "url": "https://www.hufe.edu.cn/zsw/",
       "status": "ok",
       "count": 34,
-      "time": "2026-11-09 12:52"
+      "time": "2026-11-23 12:31"
     },
     {
       "id": "zsgg",
@@ -33,7 +33,7 @@
       "url": "https://www.hufe.edu.cn/zsw/zsgg/zsgg.htm",
       "status": "ok",
       "count": 15,
-      "time": "2026-11-09 12:52"
+      "time": "2026-11-23 12:31"
     },
     {
       "id": "zszc",
@@ -41,7 +41,7 @@
       "url": "https://www.hufe.edu.cn/zsw/zszt/zszc.htm",
       "status": "ok",
       "count": 15,
-      "time": "2026-11-09 12:52"
+      "time": "2026-11-23 12:31"
     },
     {
       "id": "yxzy",
@@ -49,7 +49,7 @@
       "url": "https://www.hufe.edu.cn/zsw/zszt/yxzy.htm",
       "status": "ok",
       "count": 4,
-      "time": "2026-11-09 12:52"
+      "time": "2026-11-23 12:31"
     },
     {
       "id": "zsjz",
@@ -57,10 +57,88 @@
       "url": "https://www.hufe.edu.cn/zsw/zszt/zsjz.htm",
       "status": "ok",
       "count": 15,
-      "time": "2026-11-09 12:52"
+      "time": "2026-11-23 12:31"
     }
   ],
   "items": [
+    {
+      "title": "湖南省政府采购网：湖南财政经济学院2026年中文纸质图书采购项目公开招标招标公告",
+      "url": "http://www.ccgp-hunan.gov.cn/luban/front/detail?parentId=622707&articleId=TVbSyKtfmEgEJI4Y0hsqDg==",
+      "date": "2026-11-20",
+      "source": "学校通知公告",
+      "category": "通知公告",
+      "tags": [],
+      "freshman": false,
+      "noise": true
+    },
+    {
+      "title": "湖南财政经济学院雷锋校区12#栋学生公寓建设项目施工招标公告",
+      "url": "https://www.hnsggzy.com/#/resources/transactionDetail/construction?bidSectionId=bd373f99-b36a-45b6-b122-3902e7911077&t=GC",
+      "date": "2026-11-19",
+      "source": "学校通知公告",
+      "category": "通知公告",
+      "tags": [
+        "住宿"
+      ],
+      "freshman": false,
+      "noise": true
+    },
+    {
+      "title": "第十七届全国大学生电子商务“创新、创意及创业”挑战赛暨2027年湖南省大学生电子商务大赛湖南财政经济学院校级选拔赛通知",
+      "url": "https://www.hufe.edu.cn/info/1048/174481.htm",
+      "date": "2026-11-19",
+      "source": "学校通知公告",
+      "category": "通知公告",
+      "tags": [
+        "竞赛"
+      ],
+      "freshman": true,
+      "noise": false
+    },
+    {
+      "title": "湖南省政府采购网：湖南财政经济学院财经大数据资产开发与利用协同创新中心大规模设备更新数智化实验教学环境与数字基础设施建设项目公开招标招标公告",
+      "url": "http://www.ccgp-hunan.gov.cn/luban/front/detail?parentId=622707&articleId=js/L/9//iKoQX8gDpn24fA==",
+      "date": "2026-11-13",
+      "source": "学校通知公告",
+      "category": "通知公告",
+      "tags": [],
+      "freshman": false,
+      "noise": true
+    },
+    {
+      "title": "【外媒】新湖南：3金3银6铜！湖南财院学子在省大学生外语能力大赛中获佳绩2026.11.10",
+      "url": "https://m.voc.com.cn/xhn/news/202611/34217013.html",
+      "date": "2026-11-10",
+      "source": "学校首页要闻",
+      "category": "湖财新闻",
+      "tags": [
+        "竞赛"
+      ],
+      "freshman": true,
+      "noise": false
+    },
+    {
+      "title": "【外媒】新湖南：湖南财院党委委员、副校长曹松林率队访企拓岗 深化校企合作育人2026.11.10",
+      "url": "https://m.voc.com.cn/xhn/news/202611/34217063.html",
+      "date": "2026-11-10",
+      "source": "学校首页要闻",
+      "category": "湖财新闻",
+      "tags": [],
+      "freshman": false,
+      "noise": false
+    },
+    {
+      "title": "【外媒】新湖南：湖南财院召开学科专业及实验室建设推进会2026.11.10",
+      "url": "https://m.voc.com.cn/xhn/news/202611/34217118.html",
+      "date": "2026-11-10",
+      "source": "学校首页要闻",
+      "category": "湖财新闻",
+      "tags": [
+        "迎新"
+      ],
+      "freshman": true,
+      "noise": false
+    },
     {
       "title": "【外媒】新湖南：湖南财政经济学院：趣味竞技释活力 同心协作增情谊2026.11.05",
       "url": "https://m.voc.com.cn/xhn/news/202611/34178463.html",
