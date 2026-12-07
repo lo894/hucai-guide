@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-23 12:31",
-  "total": 126,
+  "updated": "2026-12-07 20:50",
+  "total": 130,
   "freshmanCount": 58,
   "sources": [
     {
@@ -9,15 +9,15 @@
       "url": "https://www.hufe.edu.cn/index/tzgg.htm",
       "status": "ok",
       "count": 14,
-      "time": "2026-11-23 12:31"
+      "time": "2026-12-07 20:49"
     },
     {
       "id": "home",
       "name": "学校首页要闻",
       "url": "https://www.hufe.edu.cn/",
       "status": "ok",
-      "count": 9,
-      "time": "2026-11-23 12:31"
+      "count": 8,
+      "time": "2026-12-07 20:49"
     },
     {
       "id": "zsw",
@@ -25,7 +25,7 @@
       "url": "https://www.hufe.edu.cn/zsw/",
       "status": "ok",
       "count": 34,
-      "time": "2026-11-23 12:31"
+      "time": "2026-12-07 20:49"
     },
     {
       "id": "zsgg",
@@ -33,7 +33,7 @@
       "url": "https://www.hufe.edu.cn/zsw/zsgg/zsgg.htm",
       "status": "ok",
       "count": 15,
-      "time": "2026-11-23 12:31"
+      "time": "2026-12-07 20:49"
     },
     {
       "id": "zszc",
@@ -41,7 +41,7 @@
       "url": "https://www.hufe.edu.cn/zsw/zszt/zszc.htm",
       "status": "ok",
       "count": 15,
-      "time": "2026-11-23 12:31"
+      "time": "2026-12-07 20:49"
     },
     {
       "id": "yxzy",
@@ -49,7 +49,7 @@
       "url": "https://www.hufe.edu.cn/zsw/zszt/yxzy.htm",
       "status": "ok",
       "count": 4,
-      "time": "2026-11-23 12:31"
+      "time": "2026-12-07 20:49"
     },
     {
       "id": "zsjz",
@@ -57,10 +57,22 @@
       "url": "https://www.hufe.edu.cn/zsw/zszt/zsjz.htm",
       "status": "ok",
       "count": 15,
-      "time": "2026-11-23 12:31"
+      "time": "2026-12-07 20:49"
     }
   ],
   "items": [
+    {
+      "title": "湖南财政经济学院2026年第一批专任教师公开招聘拟聘用人员公示",
+      "url": "https://www.hufe.edu.cn/info/1048/174891.htm",
+      "date": "2026-11-30",
+      "source": "学校通知公告",
+      "category": "通知公告",
+      "tags": [
+        "就业"
+      ],
+      "freshman": false,
+      "noise": true
+    },
     {
       "title": "湖南省政府采购网：湖南财政经济学院2026年中文纸质图书采购项目公开招标招标公告",
       "url": "http://www.ccgp-hunan.gov.cn/luban/front/detail?parentId=622707&articleId=TVbSyKtfmEgEJI4Y0hsqDg==",
@@ -93,6 +105,36 @@
         "竞赛"
       ],
       "freshman": true,
+      "noise": false
+    },
+    {
+      "title": "【外媒】湖南日报：把党的领导贯穿办学治校、立德树人全过程2026.11.17",
+      "url": "https://epaper.voc.com.cn/hnrb/html/2026-11/17/content_1807971.htm?div=-1&sessionid=",
+      "date": "2026-11-17",
+      "source": "学校首页要闻",
+      "category": "湖财新闻",
+      "tags": [],
+      "freshman": false,
+      "noise": false
+    },
+    {
+      "title": "【外媒】新湖南：校友回湘聚合力 同心同向共兴财——2026湖财“校友回湘”暨建设高水平应用型大学发展大会召开2026.11.17",
+      "url": "https://m.voc.com.cn/xhn/news/202611/34277983.html",
+      "date": "2026-11-17",
+      "source": "学校首页要闻",
+      "category": "湖财新闻",
+      "tags": [],
+      "freshman": false,
+      "noise": false
+    },
+    {
+      "title": "【外媒】新湖南：湖南财院副校长周劲松赴雷锋书院检查工作2026.11.17",
+      "url": "https://m.voc.com.cn/xhn/news/202611/34278023.html",
+      "date": "2026-11-17",
+      "source": "学校首页要闻",
+      "category": "湖财新闻",
+      "tags": [],
+      "freshman": false,
       "noise": false
     },
     {
